@@ -1,7 +1,7 @@
 number,title,type,state,author,url,created_at,updated_at,organization,repository,contributor
 41,ci: lock action dependencies with a workflow lockfile,PR,closed,kylebarron,https://github.com/developmentseed/geozarr-examples/pull/41,2026-11-11T21:42:15Z,2026-11-12T18:44:58Z,developmentseed,geozarr-examples,maxrjones
 208,fix: check for x/y dimensions when evaluating xarray compatibility,PR,closed,hrodmn,https://github.com/developmentseed/titiler-cmr/pull/208,2026-07-01T13:59:08Z,2026-11-07T16:45:56Z,developmentseed,titiler-cmr,kafitzgerald
-214,`/timeseries/statistics` size guard can never be skipped,Issue,closed,chuckwondo,https://github.com/developmentseed/titiler-cmr/issues/214,2026-08-26T17:17:03Z,2026-11-18T16:26:42Z,developmentseed,titiler-cmr,hrodmn
+214,`/timeseries/statistics` size guard can never be skipped,Issue,closed,chuckwondo,https://github.com/developmentseed/titiler-cmr/issues/214,2026-08-26T17:17:03Z,2026-11-27T17:36:18Z,developmentseed,titiler-cmr,hrodmn
 229,Dependabot uv PRs fail CI because pre-commit hook versions lag uv.lock,Issue,closed,chuckwondo,https://github.com/developmentseed/titiler-cmr/issues/229,2026-10-15T10:24:02Z,2026-10-22T14:36:05Z,developmentseed,titiler-cmr,kafitzgerald
 231,ci: bump uv.lock version with release-please,PR,closed,chuckwondo,https://github.com/developmentseed/titiler-cmr/pull/231,2026-10-15T13:16:53Z,2026-10-19T11:36:25Z,developmentseed,titiler-cmr,hrodmn
 232,fix(xarray): make where() masking work in expressions,PR,closed,chuckwondo,https://github.com/developmentseed/titiler-cmr/pull/232,2026-10-19T14:21:51Z,2026-10-21T17:49:33Z,developmentseed,titiler-cmr,hrodmn
@@ -30,6 +30,7 @@ number,title,type,state,author,url,created_at,updated_at,organization,repository
 313,ci: validate PR titles on pull_request,PR,closed,chuckwondo,https://github.com/developmentseed/titiler-cmr/pull/313,2026-11-10T18:50:42Z,2026-11-10T18:56:04Z,developmentseed,titiler-cmr,hrodmn
 314,chore(deps): bump soupsieve from 3.0.4 to 4.0 in the security group across 1 directory,PR,closed,dependabot[bot],https://github.com/developmentseed/titiler-cmr/pull/314,2026-11-13T23:21:37Z,2026-11-13T23:40:28Z,developmentseed,titiler-cmr,kafitzgerald
 315,fix: size timeseries steps by output size,PR,closed,chuckwondo,https://github.com/developmentseed/titiler-cmr/pull/315,2026-11-16T14:24:15Z,2026-11-18T16:29:37Z,developmentseed,titiler-cmr,ceholden
+318,Eliminate event loop blockage in async def endpoints,Issue,closed,ceholden,https://github.com/developmentseed/titiler-cmr/issues/318,2026-11-18T16:56:32Z,2026-11-27T17:36:24Z,developmentseed,titiler-cmr,ceholden
 200,feat: add Worldview Rainbow 4 and NAQFC colormaps,PR,closed,maxrjones,https://github.com/developmentseed/titiler-multidim/pull/200,2026-10-15T21:00:28Z,2026-10-20T16:50:43Z,developmentseed,titiler-multidim,hrodmn
 201,chore(deps): bump aiohttp from 3.14.3 to 3.14.4 in the security group across 1 directory,PR,closed,dependabot[bot],https://github.com/developmentseed/titiler-multidim/pull/201,2026-10-20T06:43:34Z,2026-10-20T18:20:58Z,developmentseed,titiler-multidim,kafitzgerald
 204,chore(deps): bump the all group with 18 updates,PR,closed,dependabot[bot],https://github.com/developmentseed/titiler-multidim/pull/204,2026-10-20T21:47:08Z,2026-10-22T17:26:50Z,developmentseed,titiler-multidim,kafitzgerald
