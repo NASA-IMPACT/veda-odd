@@ -1,4 +1,5 @@
 sha,message,author,committer,url,total_changes,organization,repository
+c49850cd88b721a4c79b74e3afa169c626740e92,fix: move sync code in async endpoints off of the event loop (#326),Chris Holden,GitHub,https://github.com/developmentseed/titiler-cmr/commit/c49850cd88b721a4c79b74e3afa169c626740e92,147,developmentseed,titiler-cmr
 46d9c2c360c2e61e226d54e4bc14ae60b1ca01a5,fix: check for x/y dimensions when evaluating xarray compatibility (#…,Henry Rodman,GitHub,https://github.com/developmentseed/titiler-cmr/commit/46d9c2c360c2e61e226d54e4bc14ae60b1ca01a5,645,developmentseed,titiler-cmr
 f15362e298e0eeb8d6e271133e2f5d9d37a73c14,ci: run ruff from uv.lock and configure Dependabot updates for pre-co…,Katelyn FitzGerald,GitHub,https://github.com/developmentseed/titiler-multidim/commit/f15362e298e0eeb8d6e271133e2f5d9d37a73c14,48,developmentseed,titiler-multidim
 a7c3d4a4151631ca91703c8e1a0647326e80833e,chore(deps): bump AWS CDK version and add to Depdendabot (#221),Katelyn FitzGerald,GitHub,https://github.com/developmentseed/titiler-multidim/commit/a7c3d4a4151631ca91703c8e1a0647326e80833e,25,developmentseed,titiler-multidim
