@@ -46,7 +46,7 @@ Below, the **[Roadmap Items in Detail](#roadmap-items-in-detail)** section provi
 
 The **◆** designation represents a category of ongoing work. 
 
-| Pillar                         | Past · maintain | Now · mature | Next · developing| Later · future |
+| Pillar                         | Handed off · maintain | Now · mature | Next · developing| Later · future |
 | ------------------------------ | --------------- | --------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------- |
 | **Open standards & FAIR data** | ◆ Array format (Zarr) stewardship | ◆ Geospatial conventions (GeoZarr) | Zarr Ecosystem sustainability · Codec re-architecture ·  variable chunking | Conventions + CRS utilities                                                 |
 | **Performance, cost & scale**  | Object-store access ·  ◆ Dynamic tiling |  ◆ Data virtualization ·  ◆ In-browser rendering | Virtual stores + lazy array analytics ·  ◆ Analytics-scale metadata · Storage model evaluation | Resampling/warp tooling · Query at scale · Storage cost optimization · Caching |
@@ -59,7 +59,7 @@ ODD is a research and development team, not an operations or continued-maintenan
 
 ### Lifecycle
 
-We anticipate work to move through four stages: **Later** (future, aspirational) → **Next** (developing) → **Now** (mature) → **Handed off** (owned by someone else).
+We anticipate work to move through four stages: **Later** (future, aspirational) → **Next** (developing) → **Now** (mature) → **Handed off** (maintain upstream, implementations owned by someone else).
 
 An item is ready to hand off when it passes three tests:
 
