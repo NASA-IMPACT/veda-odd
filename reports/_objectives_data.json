@@ -1425,11 +1425,48 @@
       "state_reason": null,
       "contributors": [
         [
+          "Sean Harkins",
+          "sharkinsspatial"
+        ],
+        [
           "Max Jones",
           "maxrjones"
         ]
       ],
-      "repos": []
+      "repos": [
+        [
+          "NASA-IMPACT",
+          "cloud-optimized-data-access"
+        ],
+        [
+          "virtual-zarr",
+          "hdf4-examples"
+        ],
+        [
+          "NASA-IMPACT",
+          "virtual-stores-feasibility-report"
+        ],
+        [
+          "developmentseed",
+          "dmrpp_parser_presentation"
+        ],
+        [
+          "developmentseed",
+          "SWOT_L2_LR_SSH_Expert-virtuilizarr"
+        ],
+        [
+          "developmentseed",
+          "dmrpp_parser_presentation\t2"
+        ],
+        [
+          "developmentseed",
+          "hls-virtualizarr-data-pipelines"
+        ],
+        [
+          "developmentseed",
+          "atl06_geoparquet_partitioning"
+        ]
+      ]
     },
     {
       "issue_number": 486,
@@ -1462,6 +1499,10 @@
         [
           "Julia Signell",
           "jsignell"
+        ],
+        [
+          "Chuck Daniels",
+          "chuckwondo"
         ],
         [
           "Katelyn FitzGerald",
