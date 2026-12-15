@@ -1435,7 +1435,7 @@
       ],
       "repos": [
         [
-          "NASA-IMPACT",
+          "team-odsi",
           "cloud-optimized-data-access"
         ],
         [
@@ -1443,7 +1443,7 @@
           "hdf4-examples"
         ],
         [
-          "NASA-IMPACT",
+          "team-odsi",
           "virtual-stores-feasibility-report"
         ],
         [

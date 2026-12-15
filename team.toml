@@ -1,15 +1,15 @@
 [team]
 name = "ODD"
 display_name = "VEDA/EODC ODD"
-github_org = "NASA-IMPACT"
+github_org = "team-odsi"
 github_repo = "veda-odd"
-site_url = "nasa-impact.github.io/veda-odd"
-objectives_page_url = "https://nasa-impact.github.io/veda-odd/objectives"
+site_url = "team-odsi.github.io/veda-odd"
+objectives_page_url = "https://team-odsi.github.io/veda-odd/objectives"
 token_env_var = "GH_ODD_PAT"
 
 [long_org_name_mapping]   # optional — aliases for `repo:` labels whose org exceeds GH's label length
 cng = "cloudnativegeo"
 ds = "developmentseed"
-odsi = "NASA-IMPACT"
+odsi = "team-odsi"
 vz = "virtual-zarr"
 zarr = "zarr-developers"
