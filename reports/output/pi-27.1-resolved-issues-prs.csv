@@ -1,7 +1,7 @@
 number,title,type,state,author,url,created_at,updated_at,organization,repository,contributor
-2,Presentation at the Nov 3 CODA meeting on benchmarking with Pangeo,Issue,closed,maxrjones,https://github.com/NASA-IMPACT/cloud-optimized-data-access/issues/2,2026-11-02T17:53:09Z,2026-11-16T17:08:04Z,NASA-IMPACT,cloud-optimized-data-access,maxrjones
-3,Present benchmarking scope to virtualization sub-group,Issue,closed,maxrjones,https://github.com/NASA-IMPACT/cloud-optimized-data-access/issues/3,2026-11-16T17:57:04Z,2026-11-16T17:57:14Z,NASA-IMPACT,cloud-optimized-data-access,maxrjones
-63,Remove NASA logo,Issue,closed,slesaad,https://github.com/NASA-IMPACT/virtual-stores-feasibility-report/issues/63,2026-12-08T20:34:23Z,2026-12-10T22:24:44Z,NASA-IMPACT,virtual-stores-feasibility-report,maxrjones
+2,Presentation at the Nov 3 CODA meeting on benchmarking with Pangeo,Issue,closed,maxrjones,https://github.com/team-odsi/cloud-optimized-data-access/issues/2,2026-11-02T17:53:09Z,2026-11-16T17:08:04Z,team-odsi,cloud-optimized-data-access,maxrjones
+3,Present benchmarking scope to virtualization sub-group,Issue,closed,maxrjones,https://github.com/team-odsi/cloud-optimized-data-access/issues/3,2026-11-16T17:57:04Z,2026-11-16T17:57:14Z,team-odsi,cloud-optimized-data-access,maxrjones
+63,Remove NASA logo,Issue,closed,slesaad,https://github.com/team-odsi/virtual-stores-feasibility-report/issues/63,2026-12-08T20:34:23Z,2026-12-10T22:24:44Z,team-odsi,virtual-stores-feasibility-report,maxrjones
 1096,GroupReader: one `sel` for every variable fails when the variables have different dims,Issue,closed,hrodmn,https://github.com/cogeotiff/rio-tiler/issues/1096,2026-12-02T12:24:11Z,2026-12-07T17:29:16Z,cogeotiff,rio-tiler,hrodmn
 1097,"Zarr readers: support zarr-coords type: ""array"" coordinates",Issue,closed,hrodmn,https://github.com/cogeotiff/rio-tiler/issues/1097,2026-12-02T15:04:20Z,2026-12-07T16:42:59Z,cogeotiff,rio-tiler,hrodmn
 1099,Feat/per variables sel method,PR,closed,vincentsarago,https://github.com/cogeotiff/rio-tiler/pull/1099,2026-12-02T16:10:46Z,2026-12-07T17:29:16Z,cogeotiff,rio-tiler,hrodmn

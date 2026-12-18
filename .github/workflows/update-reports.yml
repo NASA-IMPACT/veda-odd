@@ -8,7 +8,7 @@ on:
 
 jobs:
   reports:
-    uses: NASA-IMPACT/dse-oss-reports/.github/workflows/reports.yml@91207ebbca41cfeebe261f558b5ad10704148c1f  # v0.5.1
+    uses: team-odsi/dse-oss-reports/.github/workflows/reports.yml@91207ebbca41cfeebe261f558b5ad10704148c1f  # v0.5.1
     permissions:
       contents: write
       pull-requests: write

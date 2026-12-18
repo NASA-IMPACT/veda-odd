@@ -7,7 +7,7 @@ This is a non-exhaustive list of presentations by the VEDA ODD team:
 - [2026-10-08 - Level 2 data collections in Zarr](https://slides.earthmover.io/main/cng-forum-2026-level2-datacollections/)
 - [2026-10-06 - Beyond COGs and Zarr: Building truly cloud-native raster workflows at NASA with virtual zarr](https://siddharth0248.github.io/presentation-deck/nasa_virtual_zarr_odsi_benchmarks_audience.html#/slide-01)
 - [2026-10-06 - Choosing between COG, Zarr, and Virtual Zarr: Lessons from NASA on Cloud-Native Format Decisions](https://siddharth0248.github.io/presentation-deck/nasa_cloud_native_format_decisions_odsi_benchmarks_audience.html#/slide-01)
-- [2026-09-15 - Virtual Stores: From archival files to ARCO datasets without duplication](https://nasa-impact.github.io/esdis-spotlight-virtualization/)
+- [2026-09-15 - Virtual Stores: From archival files to ARCO datasets without duplication](https://team-odsi.github.io/esdis-spotlight-virtualization/)
 - [2025-12-10 - The GeoZarr Solution](https://zenodo.org/records/17898762)
 - [2025-10-18 - OGC NetCDF SWG Presentation: The GeoZarr challenge](https://zenodo.org/records/17476613)
 - [2025-10-16 - The GeoZarr Challenge](https://zenodo.org/records/17437725)
@@ -18,7 +18,7 @@ This is a non-exhaustive list of presentations by the VEDA ODD team:
 
 This is a non-exhaustive list of guides, reports, and other materials built by the VEDA ODD team:
 
-- [Zarr Visualization Report](https://github.com/NASA-IMPACT/zarr-visualization-report)
+- [Zarr Visualization Report](https://github.com/team-odsi/zarr-visualization-report)
 - [Data in the Cloud 101 Module for Open Source Geospatial Workflows in the Cloud Workshop](https://agu2025.workshops.geojupyter.org/modules/data-in-the-cloud/)
 - [Zarr DataFusion Search Examples](https://github.com/developmentseed/zarr-datafusion-search-examples)
 
